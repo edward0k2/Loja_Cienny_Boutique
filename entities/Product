@@ -1,0 +1,61 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Nome do Produto"
+    },
+    "price": {
+      "type": "number",
+      "title": "Pre\u00e7o"
+    },
+    "category": {
+      "type": "string",
+      "title": "Categoria",
+      "enum": [
+        "camiseta",
+        "chaveiro",
+        "novidade"
+      ]
+    },
+    "model": {
+      "type": "string",
+      "title": "Modelo",
+      "enum": [
+        "feminino",
+        "adulto",
+        "infantil"
+      ]
+    },
+    "image_url": {
+      "type": "string",
+      "title": "URL da Imagem"
+    },
+    "description": {
+      "type": "string",
+      "title": "Descri\u00e7\u00e3o"
+    },
+    "sizes": {
+      "type": "array",
+      "title": "Tamanhos Dispon\u00edveis",
+      "items": {
+        "type": "string"
+      }
+    },
+    "color": {
+      "type": "string",
+      "title": "Cor"
+    },
+    "in_stock": {
+      "type": "boolean",
+      "title": "Em Estoque",
+      "default": true
+    }
+  },
+  "required": [
+    "name",
+    "price",
+    "category"
+  ]
+}

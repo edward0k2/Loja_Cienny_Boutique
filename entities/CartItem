@@ -1,0 +1,37 @@
+{
+  "name": "CartItem",
+  "type": "object",
+  "properties": {
+    "product_id": {
+      "type": "string",
+      "title": "ID do Produto"
+    },
+    "product_name": {
+      "type": "string",
+      "title": "Nome do Produto"
+    },
+    "product_image": {
+      "type": "string",
+      "title": "Imagem"
+    },
+    "price": {
+      "type": "number",
+      "title": "Pre\u00e7o"
+    },
+    "size": {
+      "type": "string",
+      "title": "Tamanho"
+    },
+    "quantity": {
+      "type": "number",
+      "title": "Quantidade",
+      "default": 1
+    }
+  },
+  "required": [
+    "product_id",
+    "product_name",
+    "price",
+    "quantity"
+  ]
+}
