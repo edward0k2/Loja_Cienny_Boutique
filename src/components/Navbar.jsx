@@ -9,6 +9,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { ShoppingBag, User, Menu, X } from 'lucide-react';
 import { lojaClient } from '@/api/lojaClient';
 import { motion, AnimatePresence } from 'framer-motion';
+import logoImg from '../img/Logo.png';
 
 export default function Navbar({ cartCount, onCartOpen }) {
   const location = useLocation();
@@ -54,7 +55,7 @@ export default function Navbar({ cartCount, onCartOpen }) {
             {/* Logo */}
             <Link to="/" className="flex-shrink-0">
               <img
-                src="src/img/Logo.png"
+                src={logoImg}
                 alt="Cyenny Boutique"
                 className="h-16 md:h-20 w-auto object-contain"
               />

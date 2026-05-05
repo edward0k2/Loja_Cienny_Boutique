@@ -7,6 +7,7 @@
 // ============================================================
 import { Link } from 'react-router-dom';
 import { Heart, Instagram, Github, Linkedin } from 'lucide-react';
+import logoImg from '../img/Logo.png';
 
 export default function Footer() {
   return (
@@ -16,7 +17,7 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <img
-              src="src/img/Logo.png"
+              src={logoImg}
               alt="Cyenny Boutique"
               className="h-16 w-auto object-contain"
             />
